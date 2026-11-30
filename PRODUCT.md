@@ -53,4 +53,4 @@ A single marketing site on GitHub Pages, project site `https://amireven-crypto.g
 
 ## Accessibility & Inclusion
 
-The current site already aims at readable contrast, a skip link, keyboard menus, and `prefers-reduced-motion`. The IKG Wien demo is described as multilingual and senior-friendly; that claim belongs to the demo, not a new PIXELPOP certification. This rebuild keeps those behaviors.
+The current site already aims at readable contrast, a skip link, keyboard menus, and `prefers-reduced-motion`. The IKG Wien demo is described as multilingual (DE/EN/HE/RU, including RTL), WCAG 2.1 AA and IS 5568 accessible, with system light and dark themes; that claim belongs to the demo, not a new PIXELPOP certification. This rebuild keeps those behaviors.
