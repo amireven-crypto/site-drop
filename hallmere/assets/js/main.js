@@ -124,7 +124,7 @@
   }
   function shown(el) { return el.offsetParent !== null || getComputedStyle(el).position === 'fixed' && getComputedStyle(el).display !== 'none'; }
   function placePanel() {
-    /* QA tomer: line the panel up with the visible trigger (inline-end edge), kept inside the viewport */
+    /* QA: line the panel up with the visible trigger (inline-end edge), kept inside the viewport */
     var t = (opener && shown(opener)) ? opener : fabs.filter(shown)[0]; if (!t || panel.hidden) return;
     var vw = d.clientWidth, r = t.getBoundingClientRect(), pw = panel.offsetWidth, m = 16;
     var end = d.dir === 'rtl' ? r.left : vw - r.right;
@@ -193,7 +193,7 @@
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); visIO.unobserve(en.target); } });
     }, { threshold: 0 });
     $$('[data-reveal]').forEach(function (el) { visIO.observe(el); });
-    /* QA tomer #8: a fast jump (End key, anchor, scrollbar drag) can skip elements between two observer frames;
+    /* QA #8: a fast jump (End key, anchor, scrollbar drag) can skip elements between two observer frames;
        reveal everything at or above the viewport bottom on scroll so nothing stays at opacity 0 behind the reader */
     var revTick = false;
     function revealPassed() {

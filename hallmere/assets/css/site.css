@@ -543,7 +543,7 @@ html.a11y-motion.i18n-pending body{animation:hm-show 0s linear 1s forwards!impor
 .sec-grid>.sector:nth-child(2) .thumb{aspect-ratio:auto;min-block-size:120px;flex:1 0 auto}
 @media (max-width:1023px){.sec-grid>.sector:nth-child(-n+2) .thumb{aspect-ratio:3/1;min-block-size:0;flex:none}}
 .team-photo img{filter:saturate(.2) brightness(.62) contrast(1.05)}
-/* hero: content defines height so the board rises 40px past the bottom edge (design.md 6) */
+/* hero: content defines height so the board rises 40px past the bottom edge */
 .hero{min-block-size:0!important;justify-content:flex-start;padding-block:clamp(56px,9vh,96px) 0}
 @media (min-width:1024px){.hero{padding-block:clamp(96px,22vh,260px) 0}.hero-inner{align-items:end}.hero-copy{padding-block-end:72px}}
 @media (pointer:coarse){.lang button{min-inline-size:44px;min-block-size:44px}.ft-col a{min-block-size:44px}}
@@ -551,7 +551,7 @@ html.a11y-motion.i18n-pending body{animation:hm-show 0s linear 1s forwards!impor
 .principles li,.principle-line p,.hero-copy,.sec-head>*,.method>*,.ctl-grid>*,.con-grid>*,.car-grid>*{min-inline-size:0}
 .h1,.h2,.h3,.wordmark,.card-title{overflow-wrap:break-word}
 :lang(de) .h1,:lang(de) .h2,:lang(de) .word,:lang(de) .principle-line p,:lang(de) .card-title{hyphens:auto;-webkit-hyphens:auto}
-/* ---------- polish round 1 (Miki, unslop) ---------- */
+/* ---------- polish round 1 ---------- */
 /* 1 a11y entry: a header button at every width (the page margin is 48px at most, so no floating button can avoid content); panel opens below the header */
 .a11y-hdr{display:inline-grid}
 .a11y-fab{display:none}
@@ -564,7 +564,7 @@ html.a11y-motion.i18n-pending body{animation:hm-show 0s linear 1s forwards!impor
 .res ul{display:grid;gap:24px}
 /* 5 demo strip: short notice until the long one fits on one line */
 @media (min-width:768px) and (max-width:1023px){.demo-strip .long{display:none}.demo-strip .short{display:inline}}
-/* 6 notes are sentences: body face, not mono (design.md 3.2 rule 6) */
+/* 6 notes are sentences: body face, not mono */
 .note{font:400 .8125rem/1.5 var(--font-body);letter-spacing:0}
 /* 7 Hebrew display: Frank Ruhl Libre Regular to match the light Latin serif */
 :lang(he) .h1,:lang(he) .h2,:lang(he) .principles .word,:lang(he) .principle-line p,:lang(he) .ok-panel p,:lang(he) .ft-brand .tag,:lang(he) .sheet ul a{font-weight:300}
@@ -586,7 +586,7 @@ html.a11y-motion.i18n-pending body{animation:hm-show 0s linear 1s forwards!impor
 .site-header .nav a{padding-inline:8px}
 }
 
-/* ---------- QA round (Tomer): a11y + layout fixes, see reviews/tomer-qa.md ---------- */
+/* ---------- QA round: a11y + layout fixes ---------- */
 /* T1 text size >100% (a11y menu): the header collapses into the menu sheet earlier, nothing scrolls sideways */
 @media (max-width:1599px){html.a11y-large .nav{display:none}html.a11y-large .menu-btn{display:inline-grid}html.a11y-large .header-cta{display:none}}
 @media (max-width:1023px){html.a11y-large .site-header .lang{display:none}}
@@ -644,7 +644,7 @@ html.a11y-large :is(p,li,dd,dt,h2,h3,h4,label,summary,a,span){overflow-wrap:brea
 @media (max-width:479px){html.a11y-large .site-header .wordmark{display:inline}}
 @media (max-width:767px){.cr-item .cr-thumb{grid-row:auto}}
 
-/* QA Tomer (2): align the "Example setting" divider of sector cards in the same row (subgrid shares the row tracks) */
+/* QA (2): align the "Example setting" divider of sector cards in the same row (subgrid shares the row tracks) */
 @supports (grid-template-rows: subgrid) {
   .sec-grid>.sector{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:16px;align-content:start}
   .sec-grid>.sector>.ex{align-self:start;margin-block-start:0}

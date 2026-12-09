@@ -30,7 +30,7 @@ The ShareAlike statement applies only to the adapted versions of the two CC BY-S
 
 | File | What | Origin |
 |---|---|---|
-| `assets/img/emblem-line.svg`, `emblem-solid.svg` | Hallmere emblem (shield with H) | Original design by Miki (design.md). Not based on any real agency seal or insignia |
+| `assets/img/emblem-line.svg`, `emblem-solid.svg` | Hallmere emblem (shield with H) | Original design by PIXELPOP. Not based on any real agency seal or insignia |
 | `assets/img/favicon.svg` | Favicon | Solid emblem on a dark tile |
 | `assets/img/topo-ink.svg`, `topo-light.svg` | Topographic contour maps, fictional terrain | Generated for this project; only the stroke colour was changed (ink for light theme, light for dark theme) |
 | `assets/img/paper-noise.svg`, `stamp-ink.svg` | Paper grain and stamp-ink texture | Generated with SVG `feTurbulence` |
@@ -57,4 +57,4 @@ The rejected recipes (decrypted-text, border-beam, spotlight-card, count-up) wer
 
 ## Copy
 
-English, German and Hebrew copy comes from Yonatan's `brand.md` (kept outside the site folder), with additions in the same voice. All names, services, statements and examples are fictional.
+English, German and Hebrew copy was written for this project. All names, services, statements and examples are fictional.

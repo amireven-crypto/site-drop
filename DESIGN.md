@@ -70,4 +70,4 @@ Nav, pill buttons (primary, ghost, dark), status pill, glass window, project rai
 
 ## What this system does not claim
 
-PIXELPOP publishes no rate card, no testimonials, and no performance numbers. The meter changes scope (redesign, new website, online store). The three demos on the page are the real ones.
+PIXELPOP publishes no rate card, no testimonials, and no performance numbers. The meter changes scope (redesign, new website, online store). The four demos on the page are the real ones.
