@@ -1,0 +1,3 @@
+# Demo website by PIXELPOP – fictional company.
+User-agent: *
+Allow: /

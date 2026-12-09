@@ -1,0 +1,7 @@
+# Demo website by PIXELPOP. Hallmere is a fictional company.
+# This file only demonstrates RFC 9116; the contact is the operator of this demo (PIXELPOP).
+# Note: this site is served from a subpath (/site-drop/hallmere/), so this file is not at the host root.
+Contact: mailto:pixelpopsite@gmail.com
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: en, de, he
+Canonical: https://amireven-crypto.github.io/site-drop/hallmere/.well-known/security.txt

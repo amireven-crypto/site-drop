@@ -35,9 +35,9 @@ I18N.add({
 "live demo": "живое демо",
 "demo store": "демо-магазин",
 "concept demo": "демо-концепт",
-"Example of how a PIXELPOP build moves: brief, design, a live preview, then launch. The three demos on this page are The Barber Crew, FreshDrop Shop and IKG Wien.": "Как идёт проект PIXELPOP: бриф, дизайн, живое превью, затем запуск. Три демо на этой странице: The Barber Crew, FreshDrop Shop и IKG Wien.",
+"Example of how a PIXELPOP build moves: brief, design, a live preview, then launch. The four demos on this page are The Barber Crew, FreshDrop Shop, IKG Wien and HALLMERE.": "Как идёт проект PIXELPOP: бриф, дизайн, живое превью, затем запуск. Четыре демо на этой странице: The Barber Crew, FreshDrop Shop, IKG Wien и HALLMERE.",
 "Live work": "Работы онлайн",
-"Three sites, live online. Open any of them.": "Три сайта, уже онлайн. Откройте любой.",
+"Four sites, live online. Open any of them.": "Четыре сайта, уже онлайн. Откройте любой.",
 "Redesign · Vienna": "Редизайн · Вена",
 "Demo store": "Демо-магазин",
 "Concept · Vienna": "Концепт · Вена",
@@ -116,7 +116,7 @@ I18N.add({
 "FreshDrop Shop <span class=\"pill\">demo store</span>": "FreshDrop Shop <span class=\"pill\">демо-магазин</span>",
 "IKG Wien <span class=\"pill\">concept</span>": "IKG Wien <span class=\"pill\">концепт</span>",
 "on this page": "на этой странице",
-"3 live demos": "3 живых демо",
+"4 live demos": "4 живых демо",
 "live demos": "живых демо",
 "The quote follows the <em>preview.</em>": "Смета — после <em>превью.</em>",
 "PIXELPOP does not publish a rate card. Drag the meter to the kind of site you need. The number comes after you have tried a live preview.": "PIXELPOP не публикует прайс-лист. Передвиньте ползунок к нужному типу сайта. Цифра появится после того, как вы попробуете живое превью.",
@@ -192,3 +192,16 @@ I18N.add({
 });
 
 I18N.add({"ru": {"Privacy policy": "Политика конфиденциальности"}});
+
+I18N.add({"ru": {
+"Demo site · Private security · Fictional company": "Демо-сайт · Частная охрана · Вымышленная компания",
+"A demo website for a fictional private security company, in English, German and Hebrew, with a full right-to-left Hebrew layout. It presents services, a sample control room, sectors, team and training, and careers, with light and dark themes, an accessibility menu and a strict Content Security Policy.": "Демо-сайт вымышленной частной охранной компании на английском, немецком и иврите, с полноценным ивритским макетом справа налево. На нём представлены услуги, пример центра управления, секторы, команда и обучение, а также карьера; есть светлая и тёмная темы, меню доступности и строгая политика Content Security Policy.",
+"Demo site": "Демо-сайт",
+"Hebrew RTL": "Иврит (RTL)",
+"Accessibility": "Доступность",
+"Fictional company. No real services are offered.": "Вымышленная компания. Реальные услуги не предоставляются.",
+"HALLMERE — desktop homepage of the fictional security company demo in dark mode": "HALLMERE — главная страница демо-сайта вымышленной охранной компании на компьютере, тёмная тема",
+"HALLMERE on a phone, with the dark-mode hero": "HALLMERE на телефоне, первый экран в тёмной теме",
+"HALLMERE <span class=\"pill\">demo site</span>": "HALLMERE <span class=\"pill\">демо-сайт</span>",
+"demo site": "демо-сайт"
+}});

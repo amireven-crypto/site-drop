@@ -35,9 +35,9 @@ I18N.add({
 "live demo": "דמו חי",
 "demo store": "חנות דמו",
 "concept demo": "דמו קונספט",
-"Example of how a PIXELPOP build moves: brief, design, a live preview, then launch. The three demos on this page are The Barber Crew, FreshDrop Shop and IKG Wien.": "כך מתקדמת בנייה ב-PIXELPOP: בריף, עיצוב, תצוגה מקדימה חיה, ואז עלייה לאוויר. שלושת הדמואים בעמוד הזה הם The Barber Crew, FreshDrop Shop ו-IKG Wien.",
+"Example of how a PIXELPOP build moves: brief, design, a live preview, then launch. The four demos on this page are The Barber Crew, FreshDrop Shop, IKG Wien and HALLMERE.": "כך מתקדמת בנייה ב-PIXELPOP: בריף, עיצוב, תצוגה מקדימה חיה, ואז עלייה לאוויר. ארבעת הדמואים בעמוד הזה הם The Barber Crew, FreshDrop Shop, ‏IKG Wien והולמיר.",
 "Live work": "עבודות באוויר",
-"Three sites, live online. Open any of them.": "שלושה אתרים, באוויר. אפשר לפתוח כל אחד מהם.",
+"Four sites, live online. Open any of them.": "ארבעה אתרים, באוויר. אפשר לפתוח כל אחד מהם.",
 "Redesign · Vienna": "עיצוב מחדש · וינה",
 "Demo store": "חנות דמו",
 "Concept · Vienna": "קונספט · וינה",
@@ -116,7 +116,7 @@ I18N.add({
 "FreshDrop Shop <span class=\"pill\">demo store</span>": "FreshDrop Shop <span class=\"pill\">חנות דמו</span>",
 "IKG Wien <span class=\"pill\">concept</span>": "IKG Wien <span class=\"pill\">קונספט</span>",
 "on this page": "בעמוד הזה",
-"3 live demos": "3 דמואים חיים",
+"4 live demos": "4 דמואים חיים",
 "live demos": "דמואים חיים",
 "The quote follows the <em>preview.</em>": "הצעת המחיר מגיעה אחרי <em>התצוגה המקדימה.</em>",
 "PIXELPOP does not publish a rate card. Drag the meter to the kind of site you need. The number comes after you have tried a live preview.": "PIXELPOP לא מפרסמת מחירון. גררו את המחוון לסוג האתר שאתם צריכים. המספר מגיע אחרי שניסיתם תצוגה מקדימה חיה.",
@@ -192,3 +192,16 @@ I18N.add({
 });
 
 I18N.add({"he": {"Privacy policy": "מדיניות פרטיות"}});
+
+I18N.add({"he": {
+"Demo site · Private security · Fictional company": "אתר דמו · אבטחה פרטית · חברה בדיונית",
+"A demo website for a fictional private security company, in English, German and Hebrew, with a full right-to-left Hebrew layout. It presents services, a sample control room, sectors, team and training, and careers, with light and dark themes, an accessibility menu and a strict Content Security Policy.": "אתר דמו לחברת אבטחה פרטית בדיונית, באנגלית, בגרמנית ובעברית, עם פריסה עברית מלאה מימין לשמאל. הוא מציג שירותים, חדר בקרה לדוגמה, מגזרים, צוות והכשרה וקריירה, עם ערכות נושא בהירות וכהות, תפריט נגישות ו-Content Security Policy מחמיר.",
+"Demo site": "אתר דמו",
+"Hebrew RTL": "עברית מימין לשמאל",
+"Accessibility": "נגישות",
+"Fictional company. No real services are offered.": "חברה בדיונית. לא מוצעים שירותים אמיתיים.",
+"HALLMERE — desktop homepage of the fictional security company demo in dark mode": "HALLMERE – דף הבית לדוגמה של חברת האבטחה הבדיונית במחשב, במצב כהה",
+"HALLMERE on a phone, with the dark-mode hero": "HALLMERE בטלפון, עם אזור הפתיחה במצב כהה",
+"HALLMERE <span class=\"pill\">demo site</span>": "HALLMERE <span class=\"pill\">אתר דמו</span>",
+"demo site": "אתר דמו"
+}});
