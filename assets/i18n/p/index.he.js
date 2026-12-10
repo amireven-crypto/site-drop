@@ -195,7 +195,7 @@ I18N.add({"he": {"Privacy policy": "מדיניות פרטיות"}});
 
 I18N.add({"he": {
 "Demo site · Private security · Fictional company": "אתר דמו · אבטחה פרטית · חברה בדיונית",
-"A demo website for a fictional private security company, in English, German and Hebrew, with a full right-to-left Hebrew layout. It presents services, a sample control room, sectors, team and training, and careers, with light and dark themes, an accessibility menu and a strict Content Security Policy.": "אתר דמו לחברת אבטחה פרטית בדיונית, באנגלית, בגרמנית ובעברית, עם פריסה עברית מלאה מימין לשמאל. הוא מציג שירותים, חדר בקרה לדוגמה, מגזרים, צוות והכשרה וקריירה, עם ערכות נושא בהירות וכהות, תפריט נגישות ו-Content Security Policy מחמיר.",
+"A demo website for a fictional protective-intelligence and security firm in Vienna, built as an opened case file: a radar hero, a timeline of the run-up to an incident, a six-discipline capability index, an operations-room walkthrough and one clear call to action. In English, German and Hebrew (full right-to-left), with light and dark themes, an accessibility menu and a strict Content Security Policy.": "אתר דמו לחברה בדיונית למודיעין הגנתי ואבטחה בווינה, שנבנה כתיק פתוח: פתיח עם מכ\"ם, ציר זמן של שלב ההכנה לאירוע, אינדקס של שש דיסציפלינות, סיור בחדר הבקרה וקריאה אחת ברורה לפעולה. באנגלית, בגרמנית ובעברית (מימין לשמאל מלא), עם מצב בהיר וכהה, תפריט נגישות ומדיניות Content Security Policy קפדנית.",
 "Demo site": "אתר דמו",
 "Hebrew RTL": "עברית מימין לשמאל",
 "Accessibility": "נגישות",

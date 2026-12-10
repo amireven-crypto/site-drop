@@ -195,7 +195,7 @@ I18N.add({"ru": {"Privacy policy": "Политика конфиденциаль�
 
 I18N.add({"ru": {
 "Demo site · Private security · Fictional company": "Демо-сайт · Частная охрана · Вымышленная компания",
-"A demo website for a fictional private security company, in English, German and Hebrew, with a full right-to-left Hebrew layout. It presents services, a sample control room, sectors, team and training, and careers, with light and dark themes, an accessibility menu and a strict Content Security Policy.": "Демо-сайт вымышленной частной охранной компании на английском, немецком и иврите, с полноценным ивритским макетом справа налево. На нём представлены услуги, пример центра управления, секторы, команда и обучение, а также карьера; есть светлая и тёмная темы, меню доступности и строгая политика Content Security Policy.",
+"A demo website for a fictional protective-intelligence and security firm in Vienna, built as an opened case file: a radar hero, a timeline of the run-up to an incident, a six-discipline capability index, an operations-room walkthrough and one clear call to action. In English, German and Hebrew (full right-to-left), with light and dark themes, an accessibility menu and a strict Content Security Policy.": "Демо-сайт вымышленной фирмы защитной разведки и безопасности в Вене, построенный как открытое досье: радар на первом экране, временная шкала подготовки к инциденту, указатель из шести направлений, обзор операционного зала и один понятный призыв к действию. На английском, немецком и иврите (полноценный макет справа налево), со светлой и тёмной темами, меню доступности и строгой Content Security Policy.",
 "Demo site": "Демо-сайт",
 "Hebrew RTL": "Иврит (RTL)",
 "Accessibility": "Доступность",

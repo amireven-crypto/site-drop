@@ -28,7 +28,7 @@
     l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous';
     var me = document.currentScript;
     var base = (me && me.src) ? new URL('.', me.src) : new URL('assets/js/', location.href);
-    l.href = new URL('../fonts/frank-ruhl-libre-hebrew-400-normal.woff2', base).href;
+    l.href = new URL('../fonts/ibm-plex-sans-hebrew-hebrew-700-normal.woff2', base).href;
     document.head.appendChild(l);
   }
   d.className += ' js';
