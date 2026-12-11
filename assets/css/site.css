@@ -72,6 +72,11 @@ input, textarea { caret-color: var(--blue); }
   contain: strict;
   transform: translateZ(0);
 }
+/* No WebGL, or the visitor asked for less motion and the 3D scene is not running:
+   a still picture of the same lollipops. */
+#stream.is-static {
+  background: url("../brand/lollipops-static.svg") center / cover no-repeat;
+}
 
 .page { position: relative; z-index: 1; }
 
@@ -178,7 +183,8 @@ p { text-wrap: pretty; margin: 0; }
 .mark {
   width: 32px; height: 32px; display: block; flex: none;
 }
-.logo-word { font-size: 0.95rem; }
+.logo-3d { display: block; width: auto; height: 34px; flex: none; }
+.mark-lg-3d { display: block; width: 34px; height: 54px; }
 .links-desk {
   display: none;
   margin-inline: auto;
@@ -734,6 +740,7 @@ input::placeholder { color: #6e6e73; }
 .w-18 { --w: 18%; }
 .form-card a { color: var(--black); font-weight: 650; }
 .wordmark { width: 168px; height: auto; }
+.wordmark-3d { width: 224px; height: auto; }
 .foot-grid { display: grid; gap: var(--space-5); }
 .foot h2 { font-size: 1rem; letter-spacing: -0.02em; }
 .foot ul { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.3rem; }
@@ -805,7 +812,6 @@ input::placeholder { color: #6e6e73; }
    Desktop (900px+, fine pointer) is unchanged. */
 @media (max-width: 899px), (hover: none) and (pointer: coarse) {
   html { scroll-behavior: auto; }
-  #stream { display: none !important; }
   .loader { display: none !important; }
   .js .settle, .js .settle.in {
     animation: none;
@@ -1001,3 +1007,10 @@ input::placeholder { color: #6e6e73; }
 .statement a { color: var(--fg); text-decoration: underline; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
 .statement a:hover { text-decoration-thickness: 2px; }
 .sys-hero .lede, .sys-hero h1 { overflow-wrap: anywhere; hyphens: auto; }
+
+/* 3D wordmark on narrow phones: keep the call-to-action on one line */
+@media (max-width: 520px) {
+  .logo-3d { height: 26px; }
+  .nav-end { gap: 0.4rem; }
+  .nav-end .btn.sm { white-space: nowrap; padding-inline: 0.85rem; }
+}

@@ -14,6 +14,11 @@
   /* ——— Loader: ring counts, then the mark folds into the nav logo ——— */
   var loader = document.getElementById("loader");
   var countEl = document.getElementById("loader-count");
+  /* The 3D wordmark is wide; the loader and the plate fold into its first letter (the P lollipop). */
+  function firstLetterRect(el) {
+    var r = el.getBoundingClientRect();
+    return { left: r.left, top: r.top, width: r.height, height: r.height };
+  }
   function ready() { root.classList.add("is-ready"); }
 
   if (reduce || bot || lite || !loader) {
@@ -32,14 +37,14 @@
 
   function fold() {
     var core = document.getElementById("loader-core");
-    var mark = document.querySelector(".nav .mark");
+    var mark = document.querySelector(".nav .logo-3d");
     loader.classList.add("is-fold");
     if (!core || !mark || typeof core.animate !== "function") {
       ready();
       return;
     }
     var a = core.getBoundingClientRect();
-    var b = mark.getBoundingClientRect();
+    var b = firstLetterRect(mark);
     var dx = (b.left + b.width / 2) - (a.left + a.width / 2);
     var dy = (b.top + b.height / 2) - (a.top + a.height / 2);
     var scale = Math.max(0.12, b.width / Math.max(1, a.width));
@@ -58,83 +63,7 @@
     }
   }
 
-  /* Phone / touch: skip the live canvas and the scroll-linked plate.
-     Those two were the main sources of dropped frames on a weak CPU. */
-  /* ——— One light stream the length of the page (desktop only) ——— */
-  var canvas = document.getElementById("stream");
-  if (canvas && canvas.getContext && !lite && !bot) {
-    var ctx = canvas.getContext("2d", { alpha: true, desynchronized: true });
-    var dpr = 1;
-    var running = true;
-    var scrolling = false;
-    var scrollIdle = 0;
-    var lastDraw = 0;
-    function fit() {
-      dpr = Math.min(window.innerWidth < 700 ? 1 : 1.25, window.devicePixelRatio || 1);
-      canvas.width = Math.max(1, Math.floor(window.innerWidth * dpr));
-      canvas.height = Math.max(1, Math.floor(window.innerHeight * dpr));
-    }
-    var colors = ["#2B7BFF", "#20E0C0", "#FF8A1F", "#FF2D8A", "#BF5AF2"];
-    function ribbon(time, scrollP, index, alpha) {
-      var w = canvas.width;
-      var h = canvas.height;
-      var steps = window.innerWidth < 700 ? 28 : 40;
-      ctx.beginPath();
-      for (var i = 0; i <= steps; i++) {
-        var t = i / steps;
-        var y = t * h;
-        var wave = Math.sin(t * 5.1 + time * 0.00032 + scrollP * 7.2 + index * 0.9) * w * 0.16;
-        var wave2 = Math.sin(t * 2.05 - time * 0.0002 + index) * w * 0.06;
-        var x = w * (0.62 - scrollP * 0.12) + wave + wave2 + index * w * 0.012;
-        if (i === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
-      }
-      ctx.strokeStyle = colors[index % colors.length];
-      ctx.globalAlpha = alpha;
-      ctx.lineWidth = (index === 0 ? 2.2 : 1.1) * dpr;
-      ctx.stroke();
-      ctx.globalAlpha = 1;
-    }
-    function frame(time) {
-      if (!running) return;
-      var minDelta = scrolling ? 16 : 33;
-      if (time - lastDraw < minDelta) {
-        requestAnimationFrame(frame);
-        return;
-      }
-      lastDraw = time;
-      var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      var p = (window.scrollY || 0) / max;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      ctx.globalCompositeOperation = "source-over";
-      var n = window.innerWidth < 700 ? 2 : 3;
-      for (var i = 0; i < n; i++) ribbon(time, p, i, i === 0 ? 0.85 : 0.45);
-      var ky = (0.12 + p * 0.72) * canvas.height;
-      var kx = canvas.width * (0.62 - p * 0.1);
-      var g = ctx.createRadialGradient(kx, ky, 0, kx, ky, canvas.width * 0.16);
-      g.addColorStop(0, "rgba(43,123,255,0.22)");
-      g.addColorStop(0.5, "rgba(255,45,138,0.08)");
-      g.addColorStop(1, "rgba(255,45,138,0)");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      requestAnimationFrame(frame);
-    }
-    function onStreamScroll() {
-      scrolling = true;
-      clearTimeout(scrollIdle);
-      scrollIdle = setTimeout(function () { scrolling = false; }, 160);
-    }
-    fit();
-    window.addEventListener("resize", fit, { passive: true });
-    window.addEventListener("scroll", onStreamScroll, { passive: true });
-    document.addEventListener("visibilitychange", function () {
-      if (document.hidden) running = false;
-      else if (!reduce && !running) { running = true; requestAnimationFrame(frame); }
-    });
-    requestAnimationFrame(frame);
-  }
+  /* Background: the 3D lollipop field lives in lollipop-bg.js (one fixed-quality WebGL renderer). */
 
   /* ——— Focus-settle ——— */
   var settleNodes = [].slice.call(document.querySelectorAll(".settle"));
@@ -155,7 +84,7 @@
   /* ——— Logo plate opens from the nav mark and folds back ——— */
   var plate = document.querySelector(".plate-section");
   var plateCard = plate ? plate.querySelector(".plate-card") : null;
-  var plateLogo = document.querySelector(".nav .mark");
+  var plateLogo = document.querySelector(".nav .logo-3d");
   if (plate && plateCard && !lite && !bot) {
     var ticking = false;
     function plateFrame() {
@@ -168,7 +97,7 @@
       var eased = t * t * (3 - 2 * t);
       var wrap = plate.querySelector(".wrap");
       var box = wrap ? wrap.getBoundingClientRect() : rect;
-      var l = plateLogo ? plateLogo.getBoundingClientRect() : { left: 0, top: 0, width: 0, height: 0 };
+      var l = plateLogo ? firstLetterRect(plateLogo) : { left: 0, top: 0, width: 0, height: 0 };
       var dx = (l.left + l.width / 2) - (box.left + box.width / 2);
       var dy = (l.top + l.height / 2) - (box.top + box.height / 2);
       var scale = 0.07 + eased * 0.93;

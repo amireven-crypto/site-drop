@@ -82,7 +82,7 @@
   --inset: inset 0 1px 0 rgba(255, 255, 255, 0.9);
   --nav-bg: rgba(245, 245, 247, 0.78);
   --scrim: var(--pale);
-  --stream-alpha: 0.55;
+  --stream-alpha: 0.72;
   --plate: var(--pink);
   --plate-ink: var(--black);
   --btn: var(--blue-link);
@@ -164,7 +164,7 @@
     --inset: inset 0 1px 0 rgba(255, 255, 255, 0.14);
     --nav-bg: rgba(5, 5, 7, 0.72);
     --scrim: var(--black);
-    --stream-alpha: 0.7;
+    --stream-alpha: 0.62;
     --ghost-bg: rgba(255, 255, 255, 0.06);
     --ghost-ink: #F4F2FA;
     --pink-text: #FF7AB8;
@@ -179,7 +179,7 @@
   :root {
     --glass-blur: 0px;
     --nav-h: 64px;
-    --stream-alpha: 0;
+    --stream-alpha: 0.7;
     --shadow: 0 8px 22px rgba(29, 29, 31, 0.08);
     --shadow-soft: 0 4px 12px rgba(29, 29, 31, 0.06);
     --nav-bg: var(--bg);
@@ -187,7 +187,7 @@
 }
 @media (max-width: 899px) and (prefers-color-scheme: dark) {
   :root {
-    --stream-alpha: 0;
+    --stream-alpha: 0.7;
     --shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
     --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.28);
     --nav-bg: var(--bg);
